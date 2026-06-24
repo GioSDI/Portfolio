@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="assets/styles/style.css" />
+    <link rel="stylesheet" href="assets/styles/responsive.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <title>Ognjen Rakic — Frontend Developer</title>
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg fixed-top site-nav">
+      <div class="container">
+        <a class="navbar-brand brand-logo" href="#">
+          &lt;Ognjen <span class="dot">Rakic</span> /&gt;
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="toggler-bar"></span>
+          <span class="toggler-bar"></span>
+          <span class="toggler-bar"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+          <ul class="navbar-nav gap-1">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#education">Education</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link nav-cta" href="#contact">Let's Talk</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-bg-shape"></div>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-label">Frontend Developer</div>
+          <h1 class="hero-name">
+            Ognjen <span class="name-accent">Rakic</span>
+          </h1>
+          <p class="hero-desc">
+            Building modern, performant web experiences with clean code and
+            sharp design sense.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary-custom"
+              >View Projects
+            </a>
+            <a href="#contact" class="btn btn-ghost-custom">Contact Me</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num">5+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">4+</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">2+</span>
+              <span class="stat-label">Years Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="assets/images/react-hero.png"
+            alt="Profile"
+            class="hero-photo"
+          />
+        </div>
+      </div>
+      <div class="scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-flex">
+          <div class="about-img-col">
+            <div class="about-img-wrapper">
+              <img
+                src="assets/images/author.jpg"
+                alt="About Ognjen"
+                class="about-photo"
+              />
+            </div>
+          </div>
+          <div class="about-text-col">
+            <span class="section-eyebrow">Who I Am</span>
+            <h2 class="section-heading">
+              Crafting interfaces<br /><em>people enjoy using</em>
+            </h2>
+            <p class="about-lead">
+              I'm a passionate Frontend Developer specializing in modern,
+              responsive and engaging web experiences.
+            </p>
+            <p class="about-body">
+              I enjoy solving complex challenges through simple, clean and
+              intuitive designs. My goal is to keep improving my skills and
+              craft meaningful digital experiences — one component at a time.
+            </p>
+            <div class="about-chips">
+              <span class="chip">Clean Code</span>
+              <span class="chip">UI/UX Minded</span>
+              <span class="chip">Detail Oriented</span>
+              <span class="chip">Continuous Learner</span>
+            </div>
+            <a href="#contact" class="btn btn-primary-custom mt-4"
+              >Get In Touch</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+      <div class="container">
+        <span class="section-eyebrow">Toolbox</span>
+        <h2 class="section-heading">Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-block">
+            <div class="skill-icon-wrap">
+              <img
+                src="assets/images/html.png"
+                alt="HTML5"
+                class="skill-icon"
+              />
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h4 class="skill-name">HTML</h4>
+                <span class="skill-pct">100%</span>
+              </div>
+              <p class="skill-sub">
+                Building clean and well-structured web pages
+              </p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" style="--pct: 100%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-block">
+            <div class="skill-icon-wrap">
+              <img src="assets/images/css.png" alt="CSS3" class="skill-icon" />
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h4 class="skill-name">CSS</h4>
+                <span class="skill-pct">100%</span>
+              </div>
+              <p class="skill-sub">
+                Crafting modern layouts with pixel-perfect styling
+              </p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" style="--pct: 100%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-block">
+            <div class="skill-icon-wrap">
+              <img
+                src="assets/images/bootstrap.png"
+                alt="Bootstrap"
+                class="skill-icon"
+              />
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h4 class="skill-name">Bootstrap</h4>
+                <span class="skill-pct">95%</span>
+              </div>
+              <p class="skill-sub">
+                Creating polished interfaces with rapid prototyping
+              </p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" style="--pct: 95%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-block">
+            <div class="skill-icon-wrap">
+              <img
+                src="assets/images/javascript.png"
+                alt="JavaScript"
+                class="skill-icon"
+              />
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h4 class="skill-name">JavaScript</h4>
+                <span class="skill-pct">90%</span>
+              </div>
+              <p class="skill-sub">
+                Developing interactive features and dynamic behavior
+              </p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" style="--pct: 90%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-block">
+            <div class="skill-icon-wrap">
+              <img
+                src="assets/images/typescript.png"
+                alt="TypeScript"
+                class="skill-icon"
+              />
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h4 class="skill-name">TypeScript</h4>
+                <span class="skill-pct">85%</span>
+              </div>
+              <p class="skill-sub">
+                Writing maintainable code with enhanced reliability
+              </p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" style="--pct: 85%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-block">
+            <div class="skill-icon-wrap">
+              <img
+                src="assets/images/react.png"
+                alt="React"
+                class="skill-icon"
+              />
+            </div>
+            <div class="skill-info">
+              <div class="skill-top">
+                <h4 class="skill-name">React</h4>
+                <span class="skill-pct">80%</span>
+              </div>
+              <p class="skill-sub">
+                Designing reusable UI architecture and workflows
+              </p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" style="--pct: 80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="education-section">
+      <div class="container">
+        <span class="section-eyebrow">Background</span>
+        <h2 class="section-heading">Education</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-type">High School</span>
+                <span class="timeline-date">2021 — 2025</span>
+              </div>
+              <h3 class="timeline-title">Electrical Engineering</h3>
+              <p class="timeline-desc">
+                Network Administratior - deep dive into routing, networks, and
+                systems.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <i class="fa-solid fa-building-columns"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-type">College</span>
+                <span class="timeline-date">2025 — Present</span>
+              </div>
+              <h3 class="timeline-title">ICT</h3>
+              <p class="timeline-desc">
+                Internet Technologies - deep dive into modern web development.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-type">Self-Learning</span>
+                <span class="timeline-date">Ongoing</span>
+              </div>
+              <h3 class="timeline-title">Online Courses</h3>
+              <p class="timeline-desc">
+                Completed focused courses on modern web development and more.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <span class="section-eyebrow">Work</span>
+        <h2 class="section-heading">Projects</h2>
+
+        <div class="projects-grid">
+          <article class="proj-card card border-0">
+            <div class="proj-img-wrap">
+              <img
+                src="assets/images/travel-site.jpg"
+                class="proj-img"
+                alt="Travel Booker"
+              />
+              <div class="proj-overlay">
+                <a href="#" class="proj-link-btn"
+                  >View
+                  <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i
+                ></a>
+              </div>
+            </div>
+            <div class="card-body proj-body">
+              <div class="proj-tags">
+                <span class="proj-tag">Travel</span>
+                <span class="proj-tag">Booking</span>
+              </div>
+              <h5 class="proj-title">Travel Booker</h5>
+              <p class="proj-desc">
+                Modern travel booking platform with an intuitive interface for
+                exploring destinations, managing trips, and booking experiences.
+              </p>
+            </div>
+          </article>
+
+          <article class="proj-card card border-0">
+            <div class="proj-img-wrap">
+              <img
+                src="assets/images/skin-site.jpg"
+                class="proj-img"
+                alt="Stem"
+              />
+              <div class="proj-overlay">
+                <a href="#" class="proj-link-btn"
+                  >View
+                  <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i
+                ></a>
+              </div>
+            </div>
+            <div class="card-body proj-body">
+              <div class="proj-tags">
+                <span class="proj-tag">Beauty</span>
+                <span class="proj-tag">E-Commerce</span>
+              </div>
+              <h5 class="proj-title">Stem</h5>
+              <p class="proj-desc">
+                Modern Korean beauty e-commerce platform focused on premium
+                skincare products, seamless shopping, and an elegant user
+                experience.
+              </p>
+            </div>
+          </article>
+
+          <article class="proj-card card border-0">
+            <div class="proj-img-wrap">
+              <img
+                src="assets/images/detail-site.jpg"
+                class="proj-img"
+                alt="The Detail Dr."
+              />
+              <div class="proj-overlay">
+                <a href="#" class="proj-link-btn"
+                  >View
+                  <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i
+                ></a>
+              </div>
+            </div>
+            <div class="card-body proj-body">
+              <div class="proj-tags">
+                <span class="proj-tag">E-Commerce</span>
+                <span class="proj-tag">Cars</span>
+              </div>
+              <h5 class="proj-title">The Detail Dr.</h5>
+              <p class="proj-desc">
+                Premium auto detailing e-commerce platform focused on
+                high-quality car care products and a seamless shopping
+                experience.
+              </p>
+            </div>
+          </article>
+
+          <article class="proj-card card border-0">
+            <div class="proj-img-wrap">
+              <img
+                src="assets/images/kayali-site.jpg"
+                class="proj-img"
+                alt="Kayali"
+              />
+              <div class="proj-overlay">
+                <a href="#" class="proj-link-btn"
+                  >View
+                  <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i
+                ></a>
+              </div>
+            </div>
+            <div class="card-body proj-body">
+              <div class="proj-tags">
+                <span class="proj-tag">E-Commerce</span>
+                <span class="proj-tag">Fragnances</span>
+              </div>
+              <h5 class="proj-title">Kayali</h5>
+              <p class="proj-desc">
+                Luxury fragrance e-commerce platform focused on premium
+                perfumes, elegant design, and a seamless shopping experience.
+              </p>
+            </div>
+          </article>
+
+          <article class="proj-card card border-0">
+            <div class="proj-img-wrap">
+              <img
+                src="assets/images/loops-site.jpg"
+                class="proj-img"
+                alt="Loop Labs"
+              />
+              <div class="proj-overlay">
+                <a href="#" class="proj-link-btn"
+                  >View
+                  <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i
+                ></a>
+              </div>
+            </div>
+            <div class="card-body proj-body">
+              <div class="proj-tags">
+                <span class="proj-tag">E-Commerce</span>
+                <span class="proj-tag">SaaS</span>
+              </div>
+              <h5 class="proj-title">Loop Labs</h5>
+              <p class="proj-desc">
+                Lexury e-commerce site, focused on selling ultimate interactive
+                Light Toy: Loop Laso, a and best shopping experience
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <span class="section-eyebrow">Get In Touch</span>
+        <h2 class="section-heading">
+          Let's build<br /><em>something great</em>
+        </h2>
+
+        <div class="contact-layout">
+          <div class="contact-left">
+            <p class="contact-intro">
+              If you want to work with me or hear some good ideas or just want
+              to say hello, my inbox is always open.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon"
+                  ><i class="fa-solid fa-paintbrush"></i
+                ></span>
+                <span>Frontend development</span>
+              </li>
+              <li>
+                <span class="contact-icon"
+                  ><i class="fa-solid fa-briefcase"></i
+                ></span>
+                <span>Job offers</span>
+              </li>
+              <li>
+                <span class="contact-icon"
+                  ><i class="fa-solid fa-handshake"></i
+                ></span>
+                <span>Parthership opportunities</span>
+              </li>
+            </ul>
+            <div class="contact-socials">
+              <a
+                href="https://www.linkedin.com/"
+                target="_blank"
+                class="c-social"
+                aria-label="LinkedIn"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+
+              <a
+                href="https://www.gmail.com/"
+                class="c-social"
+                aria-label="Email"
+              >
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+              <a
+                href="https://www.github.com/"
+                target="_blank"
+                class="c-social"
+                aria-label="GitHub"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-right">
+            <form class="contact-form">
+              <div class="form-row">
+                <div class="mb-4">
+                  <label class="form-label-custom">Full Name</label>
+                  <input
+                    type="text"
+                    class="form-control contact-input"
+                    placeholder="Your name"
+                  />
+                </div>
+                <div class="mb-4">
+                  <label class="form-label-custom">Email</label>
+                  <input
+                    type="email"
+                    class="form-control contact-input"
+                    placeholder="your@email.com"
+                  />
+                </div>
+              </div>
+              <div class="mb-4">
+                <label class="form-label-custom">Subject</label>
+                <input
+                  type="text"
+                  class="form-control contact-input"
+                  placeholder="What's this about?"
+                />
+              </div>
+              <div class="mb-4">
+                <label class="form-label-custom">Message</label>
+                <textarea
+                  class="form-control contact-input"
+                  rows="5"
+                  placeholder="Tell me about your project..."
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary-custom w-100">
+                Send Message <i class="fa-solid fa-paper-plane ms-2"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-flex">
+        <div class="footer-brand">
+          <div class="brand-logo">
+            &lt;Ognjen <span class="dot">Rakic</span> /&gt;
+          </div>
+        </div>
+        <div class="footer-mid">
+          <a href="assets/pdf_ognjen.pdf" class="footer-doc-link">
+            <i class="fa-solid fa-file-arrow-down me-2"></i>Download PDF
+          </a>
+        </div>
+        <div class="footer-social">
+          <a
+            href="https://www.linkedin.com/"
+            target="_blank"
+            class="c-social"
+            aria-label="LinkedIn"
+          >
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+
+          <a href="https://www.gmail.com/" class="c-social" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a
+            href="https://www.github.com/"
+            target="_blank"
+            class="c-social"
+            aria-label="GitHub"
+          >
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+      </div>
+      <div class="container">
+        <p class="footer-copy">© 2026 Ognjen Rakic. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("animated");
+            }
+          });
+        },
+        { threshold: 0.3 },
+      );
+
+      document
+        .querySelectorAll(".skill-bar-fill")
+        .forEach((bar) => observer.observe(bar));
+    </script>
+  </body>
+</html>
