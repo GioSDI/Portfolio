@@ -154,4 +154,8 @@
   .contact-layout {
     grid-template-columns: 1fr;
   }
+
+  .sm-padding {
+    padding-inline: 15px;
+  }
 }

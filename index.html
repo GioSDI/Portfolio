@@ -121,19 +121,22 @@
       </div>
     </section>
 
-    <section id="about" class="about-section">
+    <section id="about" class="about-section sm-padding">
       <div class="container">
-        <div class="about-flex">
-          <div class="about-img-col">
+        <div class="row align-items-center gy-4">
+          <div class="col-12 col-lg-5 order-1 order-lg-1">
             <div class="about-img-wrapper">
               <img
                 src="assets/images/author.jpg"
                 alt="About Ognjen"
-                class="about-photo"
+                class="about-photo img-fluid"
               />
             </div>
           </div>
-          <div class="about-text-col">
+
+          <div
+            class="col-12 col-lg-7 order-2 order-lg-2 text-center text-lg-start"
+          >
             <span class="section-eyebrow">Who I Am</span>
             <h2 class="section-heading">
               Crafting interfaces<br /><em>people enjoy using</em>
@@ -161,7 +164,7 @@
       </div>
     </section>
 
-    <section id="skills" class="skills-section">
+    <section id="skills" class="skills-section sm-padding">
       <div class="container">
         <span class="section-eyebrow">Toolbox</span>
         <h2 class="section-heading">Skills</h2>
@@ -298,7 +301,7 @@
       </div>
     </section>
 
-    <section id="education" class="education-section">
+    <section id="education" class="education-section sm-padding">
       <div class="container">
         <span class="section-eyebrow">Background</span>
         <h2 class="section-heading">Education</h2>
@@ -310,10 +313,10 @@
             </div>
             <div class="timeline-card">
               <div class="timeline-meta">
-                <span class="timeline-type">High School</span>
+                <span class="timeline-type">School</span>
                 <span class="timeline-date">2021 — 2025</span>
               </div>
-              <h3 class="timeline-title">Electrical Engineering</h3>
+              <h3 class="timeline-title">El. Engineering</h3>
               <p class="timeline-desc">
                 Network Administratior - deep dive into routing, networks, and
                 systems.
@@ -356,7 +359,7 @@
       </div>
     </section>
 
-    <section id="projects" class="projects-section">
+    <section id="projects" class="projects-section sm-padding">
       <div class="container">
         <span class="section-eyebrow">Work</span>
         <h2 class="section-heading">Projects</h2>
@@ -502,7 +505,7 @@
       </div>
     </section>
 
-    <section id="contact" class="contact-section">
+    <section id="contact" class="contact-section sm-padding">
       <div class="container">
         <span class="section-eyebrow">Get In Touch</span>
         <h2 class="section-heading">
@@ -565,43 +568,54 @@
 
           <div class="contact-right">
             <form class="contact-form">
-              <div class="form-row">
-                <div class="mb-4">
-                  <label class="form-label-custom">Full Name</label>
+              <div class="row g-3">
+                <div class="col-12 col-lg-6">
+                  <label class="form-label form-label-custom">
+                    Full Name
+                  </label>
                   <input
                     type="text"
                     class="form-control contact-input"
                     placeholder="Your name"
                   />
                 </div>
-                <div class="mb-4">
-                  <label class="form-label-custom">Email</label>
+
+                <div class="col-12 col-lg-6">
+                  <label class="form-label form-label-custom"> Email </label>
                   <input
                     type="email"
                     class="form-control contact-input"
                     placeholder="your@email.com"
                   />
                 </div>
+
+                <div class="col-12">
+                  <label class="form-label form-label-custom"> Subject </label>
+                  <input
+                    type="text"
+                    class="form-control contact-input"
+                    placeholder="What's this about?"
+                  />
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label form-label-custom"> Message </label>
+                  <textarea
+                    class="form-control contact-input"
+                    rows="5"
+                    placeholder="Tell me about your project..."
+                  ></textarea>
+                </div>
+
+                <div class="col-12">
+                  <button
+                    type="submit"
+                    class="btn btn-primary btn-primary-custom contact-btn w-100 py-3"
+                  >
+                    Send Message
+                  </button>
+                </div>
               </div>
-              <div class="mb-4">
-                <label class="form-label-custom">Subject</label>
-                <input
-                  type="text"
-                  class="form-control contact-input"
-                  placeholder="What's this about?"
-                />
-              </div>
-              <div class="mb-4">
-                <label class="form-label-custom">Message</label>
-                <textarea
-                  class="form-control contact-input"
-                  rows="5"
-                  placeholder="Tell me about your project..."
-                ></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary-custom w-100">
-                Send Message <i class="fa-solid fa-paper-plane ms-2"></i>
-              </button>
             </form>
           </div>
         </div>
@@ -616,7 +630,11 @@
           </div>
         </div>
         <div class="footer-mid">
-          <a href="assets/pdf_ognjen.pdf" class="footer-doc-link">
+          <a
+            href="assets/pdf_ognjen.pdf"
+            class="footer-doc-link"
+            target="_blank"
+          >
             <i class="fa-solid fa-file-arrow-down me-2"></i>Download PDF
           </a>
         </div>
